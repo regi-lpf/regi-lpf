@@ -46,6 +46,6 @@
 ---
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=regi-lpf&rank_icon=github&hide_title=true&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=regi-lpf&layout=compact&langs_count=5&theme=transparent&hide_border=true" alt="Top Languages" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=regi-lpf&rank_icon=github&hide_title=true&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" height="185"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=regi-lpf&layout=compact&langs_count=5&theme=transparent&hide_border=true" alt="Top Languages" height="185"/>
 </p>
